@@ -6,9 +6,9 @@
 
 ### See examples
 
-**[quickbooks-approval-mcp](https://github.com/falconsg/quickbooks-approval-mcp)** lets Claude read QuickBooks and propose expenses and deposits. A person approves each one on a web page before it posts. You can try it in one minute with made-up data.
+**[quickbooks-mcp](https://github.com/falconsg/quickbooks-mcp)** lets Claude read QuickBooks and propose expenses and deposits. A person approves each one on a web page before it posts. You can try it in one minute with made-up data.
 
-**[sheets-crm-mcp](https://github.com/falconsg/sheets-crm-mcp)** lets Claude search and add contacts in one Google Sheet. It can't edit or delete anything, only approved people can sign in, and every request is logged.
+**[google-sheets-crm](https://github.com/falconsg/google-sheets-crm)** lets Claude search and add contacts in one Google Sheet. It can't edit or delete anything, only approved people can sign in, and every request is logged.
 
 ### Get in touch
 
